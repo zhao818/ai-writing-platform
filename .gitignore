@@ -1,0 +1,16 @@
+# 虚拟环境 / 依赖
+backend/venv/
+frontend/node_modules/
+__pycache__/
+*.pyc
+
+# 敏感信息
+.env
+*.db
+
+# 构建产物（前端 dist 由 CI/CD 构建）
+frontend/dist/
+
+# 蚂蚁堆数据（原始标注图片，太大）
+蚂蚁堆/
+蚂蚁堆_原始标注发现/
